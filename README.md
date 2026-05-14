@@ -18,6 +18,8 @@ npm install
 npm run ios
 ```
 
+The repro pins `@expo/ui` to the affected `56.0.7` release.
+
 ## Repro Steps
 
 1. Tap **Behind sheet tap count** and confirm the count increments.
@@ -39,4 +41,3 @@ Control case:
 
 Backdrop dismissal continues to work because the native dismissal path emits
 `onIsPresentedChange(false)`, which unmounts the sheet host.
-
